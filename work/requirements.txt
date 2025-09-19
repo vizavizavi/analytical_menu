@@ -1,0 +1,6 @@
+pandas
+matplotlib
+Pillow
+openpyxl
+tkintertable
+python-dateutil
